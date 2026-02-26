@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variables de entorno
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Distribución
+dist/
+build/
+*.egg-info/
